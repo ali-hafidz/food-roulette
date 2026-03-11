@@ -1,0 +1,57 @@
+[
+    {
+        "name": "Kowawa Kedai Kopi",
+        "location": "Jl. Gelap Nyawang No. 2",
+        "tags": [
+            "manual brew",
+            "nongkrong",
+            "budget friendly",
+            "outdoor"
+        ],
+        "description": "A favorite for students looking for quality beans at affordable prices. Great for a quick caffeine fix or casual chat."
+    },
+    {
+        "name": "Black Romantic Cafe",
+        "location": "Jl. Gelap Nyawang Blok B (Front of Bank Muamalat)",
+        "tags": [
+            "working space",
+            "nongkrong",
+            "student favorite",
+            "meal focus"
+        ],
+        "description": "A classic ITB student spot known for being cozy enough to spend hours doing assignments while having a full meal."
+    },
+    {
+        "name": "Kantin Salman ITB (Coffee Corner)",
+        "location": "Jl. Ganesa No. 7 (Entrance at Gelap Nyawang)",
+        "tags": [
+            "working space",
+            "nongkrong",
+            "halal",
+            "quiet atmosphere"
+        ],
+        "description": "While part of the mosque complex, the canteen and its coffee stalls offer a very peaceful environment for working."
+    },
+    {
+        "name": "Kedai Kopi Bara",
+        "location": "Jl. Gelap Nyawang",
+        "tags": [
+            "nongkrong",
+            "outdoor",
+            "budget friendly",
+            "smoking area"
+        ],
+        "description": "Typically caters to the late-night student crowd. Very casual and perfect for 'nongkrong' until late."
+    },
+    {
+        "name": "One Eighty Coffee and Music",
+        "location": "Jl. Ganesa No. 3 (Corner of Gelap Nyawang)",
+        "tags": [
+            "working space",
+            "aesthetic",
+            "live music",
+            "pool side"
+        ],
+        "description": "Technically on Jl. Ganesa but sits right at the intersection of Gelap Nyawang. Famous for seating inside a shallow pool; great for WFC (Work From Cafe)."
+    }
+]

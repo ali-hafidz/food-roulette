@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Coffee Roulette — let the wheel decide where you and your team get coffee today. Includes a full list of nearby coffee shops." />
+  <title>☕ Coffee Roulette</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Coffee Roulette</span>
+      </div>
+      <p class="header-tagline">No more decision fatigue</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== ROULETTE SECTION ===== -->
+    <section class="roulette-section" id="roulette">
+      <div class="roulette-container">
+        <div class="roulette-header">
+          <h1>Where to today?</h1>
+          <p class="roulette-subtitle">Spin the wheel and let fate decide your next coffee break ✨</p>
+        </div>
+
+        <!-- Shuffle ticker (name cycles during spin) -->
+        <div class="ticker-wrap" id="ticker-wrap" aria-live="polite" aria-label="Coffee shop name shuffling during spin">
+          <div class="ticker-text" id="ticker-text">?</div>
+        </div>
+
+        <!-- Spin button -->
+        <button class="spin-btn" id="spin-btn" aria-label="Spin to pick a random coffee shop">
+          <span class="spin-btn-icon">🎲</span>
+          <span class="spin-btn-label">Spin!</span>
+        </button>
+
+        <!-- Empty state warning -->
+        <p class="empty-warning hidden" id="empty-warning">
+          ⚠️ Add at least 2 coffee shops to spin the roulette.
+        </p>
+
+        <!-- Result card -->
+        <div class="result-card hidden" id="result-card" aria-live="polite">
+          <div class="result-badge">Today's Pick 🎉</div>
+          <h2 class="result-name" id="result-name"></h2>
+          <p class="result-location" id="result-location">
+            <span class="result-location-icon">📍</span>
+            <span id="result-location-text"></span>
+          </p>
+          <div class="result-tags" id="result-tags"></div>
+          <p class="result-description" id="result-description"></p>
+          <button class="respin-btn" id="respin-btn" aria-label="Spin again">
+            🔄 Spin Again
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== DIVIDER ===== -->
+    <div class="section-divider">
+      <span class="divider-label">Nearby Coffee Shops</span>
+    </div>
+
+    <!-- ===== COFFEE SHOP LIST SECTION ===== -->
+    <section class="list-section" id="shops">
+      <div class="list-container">
+        <div class="list-header">
+          <h2 class="list-title">All Coffee Shops</h2>
+          <span class="shop-count" id="shop-count"></span>
+        </div>
+
+        <!-- Shop cards grid -->
+        <div class="shop-grid" id="shop-grid" aria-label="Coffee shop list">
+          <!-- Cards injected by app.js -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>Made with ☕ &amp; <span style="color:var(--accent)">♥</span> for the team</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
